@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>[#KAN-5] Products page: The &quot;Remove&quot; button doesn&#39;t remove the product from the cart when clicked</title>
+    <title>[#KAN-5] [Products] The &quot;Remove&quot; button doesn&#39;t remove an added product from the cart</title>
     <meta http-equiv="Content-Type" Content="application/vnd.ms-word; charset=UTF-8">
         <style type="text/css">
 
@@ -78,9 +78,9 @@ hr.fullcontent
     <tr>
         <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
                             <h3 class="formtitle">
-                        [KAN-5]&nbsp;<a href="https://lirokkislavela.atlassian.net/browse/KAN-5">Products page: The &quot;Remove&quot; button doesn&#39;t remove the product from the cart when clicked</a>
+                        [KAN-5]&nbsp;<a href="https://lirokkislavela.atlassian.net/browse/KAN-5">[Products] The &quot;Remove&quot; button doesn&#39;t remove an added product from the cart</a>
             <span class="subText">
-               Создано: 26/ноя/26                   &nbsp;Обновлено: 26/ноя/26
+               Создано: 26/ноя/26                   &nbsp;Обновлено: 29/ноя/26
 
                                             </span>
             </h3>
@@ -251,26 +251,27 @@ hr.fullcontent
         <td id="descriptionArea">
             <p><b>Environment:</b> Google Chrome</p>
 
-<p><b>Preconditions:</b> User has an account (error_user) and opens <a href="https://www.saucedemo.com" title="smart-link" class="external-link" rel="nofollow noreferrer">https://www.saucedemo.com</a> </p>
+<p><b>Preconditions:</b> User has an account <tt>(error_user)</tt> and opens <a href="https://www.saucedemo.com" title="smart-link" class="external-link" rel="nofollow noreferrer">https://www.saucedemo.com</a> </p>
 
 <p><b>STR:</b></p>
 
 <ol>
-	<li>Log in as error_user.</li>
-	<li>Click the "Add to cart" button on any product card (e.g., "Sauce Labs Bike Light").</li>
-	<li>Click the "Remove" button on the same product card.</li>
+	<li>Log in as <tt>error_user</tt>.</li>
+	<li>Click the <tt>"Add to cart"</tt> button on the <tt>"Sauce Labs Bike Light"</tt> product card.</li>
+	<li>Click the <tt>"Remove"</tt> button on the same product card.</li>
 </ol>
 
 
-<p><b>Actual Result:</b> The product isn't removed from the cart. The button stays "Remove", the cart counter doesn't decrease, and the error "Uncaught Error: Failed to remove item from cart." appears in Console.</p>
+<p><b>Actual Result:</b> The product is not removed from the cart: the button stays <tt>"Remove"</tt> and the cart badge counter does not decrease.<br/>
+<em>(</em><ins><em>Note</em></ins><em>: Also reproduces on</em> <tt>"Sauce Labs Backpack"</tt> <em>and</em> <tt>"Sauce Labs Onesie"</tt><em>; other product cards cannot be added to the cart at all).</em></p>
 
-<p><b>Expected Result:</b> The product is removed from the cart, the button changes back to "Add to cart", and the cart counter decreases by 1.</p>
+<p><b>Expected Result:</b> The product is removed from the cart, the button changes back to <tt>"Add to cart"</tt>, and the cart badge counter decreases by 1.</p>
             <br/>
         </td>
     </tr>
     </table>
 
-Полученный Sun Nov 29 01:47:27 UTC 2026 Kacchan используя JIRA 1001.0.0-SNAPSHOT#100297-rev:b98c7080b2b5bfa1670476e0715f746ffa0c3df0.
+Полученный Sun Nov 29 13:42:11 UTC 2026 Kacchan используя JIRA 1001.0.0-SNAPSHOT#100297-rev:b98c7080b2b5bfa1670476e0715f746ffa0c3df0.
 
 </body>
 </html>
