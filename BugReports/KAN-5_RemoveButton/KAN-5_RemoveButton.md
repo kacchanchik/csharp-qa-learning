@@ -1,6 +1,7 @@
 # [KAN-5] [Products] The "Remove" button doesn't remove an added product from the cart
 
 **Type:** Bug
+
 **Priority:** High
 
 **Environment:** Google Chrome
