@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson_Classes", "Lesson_Cl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson_Constructors", "Lesson_Constructors\Lesson_Constructors.csproj", "{860650D8-6693-4A4D-9169-FA715C9FA0A2}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson_Properties", "Lesson_Properties\Lesson_Properties.csproj", "{7F9F94D2-851C-42D3-9346-7D79C5ED6F3E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -51,6 +53,14 @@ Global
 		{860650D8-6693-4A4D-9169-FA715C9FA0A2}.Release|Any CPU.Build.0 = Release|Any CPU
 		{860650D8-6693-4A4D-9169-FA715C9FA0A2}.Release|x86.ActiveCfg = Release|Any CPU
 		{860650D8-6693-4A4D-9169-FA715C9FA0A2}.Release|x86.Build.0 = Release|Any CPU
+		{7F9F94D2-851C-42D3-9346-7D79C5ED6F3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F9F94D2-851C-42D3-9346-7D79C5ED6F3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F9F94D2-851C-42D3-9346-7D79C5ED6F3E}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{7F9F94D2-851C-42D3-9346-7D79C5ED6F3E}.Debug|x86.Build.0 = Debug|Any CPU
+		{7F9F94D2-851C-42D3-9346-7D79C5ED6F3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F9F94D2-851C-42D3-9346-7D79C5ED6F3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F9F94D2-851C-42D3-9346-7D79C5ED6F3E}.Release|x86.ActiveCfg = Release|Any CPU
+		{7F9F94D2-851C-42D3-9346-7D79C5ED6F3E}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
